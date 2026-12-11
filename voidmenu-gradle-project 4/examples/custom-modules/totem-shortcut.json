@@ -1,0 +1,6 @@
+{
+  "id": "totem_quick_toggle",
+  "name": "Totem Quick Toggle",
+  "description": "Shortcut for the built-in Auto Totem module.",
+  "target": "auto_totem"
+}

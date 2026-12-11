@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "voidmenu",
+  "version": "${version}",
+  "name": "VOID Menu",
+  "description": "A clean client menu with Chest, Player, Hitbox and Ore ESP plus an FPS overlay. ESP features only work in single-player, LAN worlds you host, or servers that opt in.",
+  "authors": ["VOID Menu"],
+  "license": "MIT",
+  "icon": "assets/voidmenu/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.voidmenu.VoidMenuClient"]
+  },
+  "mixins": [
+    { "config": "voidmenu.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
